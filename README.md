@@ -37,6 +37,7 @@
 4. W1-1 验收通过后，按 [W1-2 批量巡检指南](docs/w1-2-inspection-guide.md) 实现四类检查，验证单节点异常时的结果保留与批次汇总。
 5. 巡检流程稳定后，按 [W1-3 配置发布与回滚指南](docs/w1-3-release-rollback-guide.md) 跑通候选校验、发布、版本验证和失败恢复。
 6. 第一周流程验收后，按 [W2-1 后端数据与 API 指南](docs/w2-1-backend-data-api-guide.md) 建立持久化模型、节点管理接口和任务查询基础。
+7. 数据与接口验收后，按 [W2-2 异步执行指南](docs/w2-2-async-execution-guide.md) 接入队列与 Runner，验证投递异常、重复消息和逐节点结果回写。
 
 当前可以做环境准备；项目启动命令会在实验环境实现并验证后补充。
 
@@ -49,6 +50,7 @@
 | [W1-2 指南](docs/w1-2-inspection-guide.md) | 批量巡检输入、检查判据、部分失败处理与故障验收 |
 | [W1-3 指南](docs/w1-3-release-rollback-guide.md) | 候选配置校验、版本生效验证、失败恢复与指定版本回滚 |
 | [W2-1 指南](docs/w2-1-backend-data-api-guide.md) | 数据关系、接口边界、事务、历史快照与迁移验收 |
+| [W2-2 指南](docs/w2-2-async-execution-guide.md) | 异步提交、投递异常、Worker 领取、Runner 事件与故障验收 |
 
 每次围绕一个任务编号推进，由学习者逐步实现，助手辅助解释原理、设计、排错和代码审查。任务通过验收后，再在计划中更新进度并记录证据。
 
