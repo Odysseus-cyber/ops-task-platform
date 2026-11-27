@@ -40,6 +40,7 @@
 7. 数据与接口验收后，按 [W2-2 异步执行指南](docs/w2-2-async-execution-guide.md) 接入队列与 Runner，验证投递异常、重复消息和逐节点结果回写。
 8. 异步巡检验收后，按 [W2-3 任务页面指南](docs/w2-3-task-ui-guide.md) 实现目标选择、任务历史与详情，验证状态展示、轮询和日志续读。
 9. 基础页面验收后，按 [W3-1 版本发布指南](docs/w3-1-versioned-release-guide.md) 接入配置归档、逐节点发布、失败恢复和指定版本回滚。
+10. 版本变更验收后，按 [W3-2 去重与互斥指南](docs/w3-2-idempotency-locking-guide.md) 实现请求幂等、节点占用、条件释放和并发验收。
 
 当前可以做环境准备；项目启动命令会在实验环境实现并验证后补充。
 
@@ -55,6 +56,7 @@
 | [W2-2 指南](docs/w2-2-async-execution-guide.md) | 异步提交、投递异常、Worker 领取、Runner 事件与故障验收 |
 | [W2-3 指南](docs/w2-3-task-ui-guide.md) | 页面与接口对应、提交异常、状态展示、轮询及浏览器验收 |
 | [W3-1 指南](docs/w3-1-versioned-release-guide.md) | 节点版本归档、发布前备份、结果汇总、失败恢复与回滚验收 |
+| [W3-2 指南](docs/w3-2-idempotency-locking-guide.md) | 请求去重、节点变更占用、异常保留与并发验收 |
 
 每次围绕一个任务编号推进，由学习者逐步实现，助手辅助解释原理、设计、排错和代码审查。任务通过验收后，再在计划中更新进度并记录证据。
 
