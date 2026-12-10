@@ -34,49 +34,12 @@
 1. 阅读 [六周实施计划](PLAN.md)，了解任务顺序、学习要点和验收标准。
 2. 打开 [W1-1 实验准备与验收指南](docs/w1-1-lab-guide.md)，完成目前可执行的工具与环境检查，填写本地环境记录。
 3. 后续实现 W1-1 的容器构建和运行配置，建立三个实验目标，再按指南逐个验证 SSH、HTTP 和重建后的行为。
-4. W1-1 验收通过后，按 [W1-2 批量巡检指南](docs/w1-2-inspection-guide.md) 实现四类检查，验证单节点异常时的结果保留与批次汇总。
-5. 巡检流程稳定后，按 [W1-3 配置发布与回滚指南](docs/w1-3-release-rollback-guide.md) 跑通候选校验、发布、版本验证和失败恢复。
-6. 第一周流程验收后，按 [W2-1 后端数据与 API 指南](docs/w2-1-backend-data-api-guide.md) 建立持久化模型、节点管理接口和任务查询基础。
-7. 数据与接口验收后，按 [W2-2 异步执行指南](docs/w2-2-async-execution-guide.md) 接入队列与 Runner，验证投递异常、重复消息和逐节点结果回写。
-8. 异步巡检验收后，按 [W2-3 任务页面指南](docs/w2-3-task-ui-guide.md) 实现目标选择、任务历史与详情，验证状态展示、轮询和日志续读。
-9. 基础页面验收后，按 [W3-1 版本发布指南](docs/w3-1-versioned-release-guide.md) 接入配置归档、逐节点发布、失败恢复和指定版本回滚。
-10. 版本变更验收后，按 [W3-2 去重与互斥指南](docs/w3-2-idempotency-locking-guide.md) 实现请求幂等、节点占用、条件释放和并发验收。
-11. 去重与占用验收后，按 [W3-3 超时与中断核对指南](docs/w3-3-timeout-recovery-guide.md) 实现巡检有限重试、任务心跳、异常检测和变更中断后的现场核对。
-12. 执行可靠性验收后，按 [W4-1 权限与审计指南](docs/w4-1-access-audit-guide.md) 接入操作者与只读者、后端授权和可追溯的操作记录。
-13. 权限与审计验收后，按 [W4-2 测试与 CI 指南](docs/w4-2-testing-ci-guide.md) 建立关键自动化测试，验证数据库并发与真实队列链路，再接入 GitHub Actions。
-14. 核心测试验收后，按 [W4-3 交付与演示指南](docs/w4-3-core-delivery-demo-guide.md) 整理运行材料、完成空环境复现，并录制有证据关联的核心流程演示。
-15. 核心版本交付后，按 [W5-1 任务监控指南](docs/w5-1-task-monitoring-guide.md) 接入指标与看板，验证等待积压告警、数据缺失提示及恢复过程。
-16. 监控验收后，按 [W5-2 故障演练指南](docs/w5-2-failure-drills-guide.md) 逐项注入五类故障，记录排查、恢复、时间线与重置后的复验。
-17. 故障恢复并确认环境后，按 [W5-3 实测报告指南](docs/w5-3-measurement-report-guide.md) 对比手工 SSH 与平台操作，固定计时口径，保留逐次记录并汇总真实结果。
-18. 演练和实测发现问题后，按 [W6-1 修复与回归指南](docs/w6-1-fix-regression-guide.md) 固定复现条件、验证根因、完成修复与回归，保留前后证据和设计取舍。
-19. 实现与验证材料齐备后，按 [W6-2 作品与简历指南](docs/w6-2-portfolio-resume-guide.md) 整理展示入口、能力证据和三条项目描述，核对规模、数字与个人贡献。
-20. 作品材料整理后，按 [W6-3 讲解与排障指南](docs/w6-3-interview-troubleshooting-guide.md) 练习 5 分钟介绍、15 分钟深入讲解和真实故障排查，保留回答依据与复盘记录。
 
 当前可以做环境准备；项目启动命令会在实验环境实现并验证后补充。
 
 ## 文档导航与协作
 
-| 文档 | 用途 |
-| --- | --- |
-| [PLAN.md](PLAN.md) | 六周路线、任务清单、核心设计与验收场景 |
-| [W1-1 指南](docs/w1-1-lab-guide.md) | 环境检查、连接信息记录、逐节点验证与排查顺序 |
-| [W1-2 指南](docs/w1-2-inspection-guide.md) | 批量巡检输入、检查判据、部分失败处理与故障验收 |
-| [W1-3 指南](docs/w1-3-release-rollback-guide.md) | 候选配置校验、版本生效验证、失败恢复与指定版本回滚 |
-| [W2-1 指南](docs/w2-1-backend-data-api-guide.md) | 数据关系、接口边界、事务、历史快照与迁移验收 |
-| [W2-2 指南](docs/w2-2-async-execution-guide.md) | 异步提交、投递异常、Worker 领取、Runner 事件与故障验收 |
-| [W2-3 指南](docs/w2-3-task-ui-guide.md) | 页面与接口对应、提交异常、状态展示、轮询及浏览器验收 |
-| [W3-1 指南](docs/w3-1-versioned-release-guide.md) | 节点版本归档、发布前备份、结果汇总、失败恢复与回滚验收 |
-| [W3-2 指南](docs/w3-2-idempotency-locking-guide.md) | 请求去重、节点变更占用、异常保留与并发验收 |
-| [W3-3 指南](docs/w3-3-timeout-recovery-guide.md) | 超时边界、有限重试、任务心跳、变更中断核对与故障验收 |
-| [W4-1 指南](docs/w4-1-access-audit-guide.md) | 角色权限、账号会话、操作人身份、事务审计与权限验收 |
-| [W4-2 指南](docs/w4-2-testing-ci-guide.md) | 测试分层、临时数据、并发与故障注入、队列测试及 CI 证据 |
-| [W4-3 指南](docs/w4-3-core-delivery-demo-guide.md) | 核心交付材料、环境复现、架构讲解、演示脚本与证据索引 |
-| [W5-1 指南](docs/w5-1-task-monitoring-guide.md) | 指标口径、只读采集、Grafana 看板、积压告警与对账验收 |
-| [W5-2 指南](docs/w5-2-failure-drills-guide.md) | 五类故障注入、现场排查、恢复复验、报告模板与重演要求 |
-| [W5-3 指南](docs/w5-3-measurement-report-guide.md) | 手工与平台对比条件、计时口径、配对重测、原始记录与实测报告 |
-| [W6-1 指南](docs/w6-1-fix-regression-guide.md) | 问题分类、复现与根因、修复范围、回归矩阵、前后证据与设计取舍 |
-| [W6-2 指南](docs/w6-2-portfolio-resume-guide.md) | 作品展示路径、能力证据对应、实测数字引用、三条简历模板与材料验收 |
-| [W6-3 指南](docs/w6-3-interview-troubleshooting-guide.md) | 项目讲解安排、八个面试问题、现场排障步骤、练习记录与验收 |
+打开 [完整文档导航](docs/README.md)，按六周阶段查看 18 篇指南，或按投递异常、变更冲突、中断恢复等具体问题查找入口。每次围绕当前任务阅读，无需先读完全部文档。
 
 每次围绕一个任务编号推进，由学习者逐步实现，助手辅助解释原理、设计、排错和代码审查。任务通过验收后，再在计划中更新进度并记录证据。
 
