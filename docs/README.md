@@ -27,6 +27,7 @@
 | W3-1 | [配置版本发布与回滚验收记录](templates/w3-1-versioned-release-record.md) | 节点版本映射、本次备份、逐轮生效验证、原操作与恢复结论及批次核对 |
 | W3-2 | [请求幂等与节点互斥验收记录](templates/w3-2-idempotency-locking-record.md) | 同键重放、并发事务、整批占用、条件释放、旧持有者与资料更新竞争 |
 | W3-3 | [超时与中断核对记录](templates/w3-3-timeout-recovery-record.md) | 重试与预算、心跳扫描、停止证据、现场维护、条件解除及实测耗时 |
+| W4-1 | [角色权限与操作审计验收记录](templates/w4-1-access-audit-record.md) | 实际路由权限、会话与 CSRF、账号变更竞争、拒绝副作用及审计关联 |
 
 模板保持空白，每轮实际结果填写在独立副本中；操作步骤与通过判据仍以对应指南为准。模板文件包含建议保存位置和填写说明。
 
