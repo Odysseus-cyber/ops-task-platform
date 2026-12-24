@@ -30,6 +30,7 @@
 | W4-1 | [角色权限与操作审计验收记录](templates/w4-1-access-audit-record.md) | 实际路由权限、会话与 CSRF、账号变更竞争、拒绝副作用及审计关联 |
 | W4-2 | [测试与 CI 验收记录](templates/w4-2-testing-ci-record.md) | 用例与作业覆盖、迁移及隔离、真实队列、失败有效性、提交和报告关联 |
 | W4-3 | [核心交付与演示验收记录](templates/w4-3-core-delivery-record.md) | 固定版本、空环境复现、任务与录像关联、完整实验索引及重启重建复验 |
+| W5-1 | [任务监控验收记录](templates/w5-1-task-monitoring-record.md) | 数据库与指标对账、Histogram 样本、采集有效性、告警触发及真实恢复 |
 
 模板保持空白，每轮实际结果填写在独立副本中；操作步骤与通过判据仍以对应指南为准。模板文件包含建议保存位置和填写说明。
 
