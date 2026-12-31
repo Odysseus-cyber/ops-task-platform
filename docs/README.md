@@ -33,6 +33,7 @@
 | W5-1 | [任务监控验收记录](templates/w5-1-task-monitoring-record.md) | 数据库与指标对账、Histogram 样本、采集有效性、告警触发及真实恢复 |
 | W5-2 | [故障演练与恢复复验记录](templates/w5-2-failure-drill-record.md) | 注入生效证明、观察与排查、恢复维护、监控时间线及五类独立重演 |
 | W5-3 | [操作对比实测记录](templates/w5-3-measurement-record.md) | 冻结方案、配对轮次、逐次计时、异常保留、样本汇总与数字追溯 |
+| W6-1 | [问题修复与回归验证记录](templates/w6-1-fix-regression-record.md) | 观察分类、问题复现、根因证据、修复前后对照、回归尝试与关闭依据 |
 
 模板保持空白，每轮实际结果填写在独立副本中；操作步骤与通过判据仍以对应指南为准。模板文件包含建议保存位置和填写说明。
 
